@@ -1,0 +1,35 @@
+{
+    "project": "TurbineGuard: Recent-Regime Model Selection",
+    "target": "NOX",
+    "drift_development_years": [
+        2011,
+        2012,
+        2013
+    ],
+    "drift_detection_year": 2014,
+    "recent_regime_training_fraction": 0.7,
+    "recent_regime_validation_fraction": 0.3,
+    "selected_training_window": "Short recent 2014 window",
+    "selected_feature_scope": "Operational + CO",
+    "selected_features": [
+        "AT",
+        "AP",
+        "AH",
+        "AFDP",
+        "GTEP",
+        "TIT",
+        "TAT",
+        "TEY",
+        "CDP",
+        "CO"
+    ],
+    "selected_model": "Gradient Boosting",
+    "selection_metric": "Lowest RMSE on final 30% of 2014",
+    "final_test_year": 2015,
+    "uses_CO": true,
+    "tolerance_metrics": [
+        "Within \u00b15 mg/m\u00b3",
+        "Within \u00b110 mg/m\u00b3"
+    ],
+    "random_state": 42
+}
